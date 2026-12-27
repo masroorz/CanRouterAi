@@ -14,11 +14,12 @@ Prices are USD per **1 million tokens**. Both CanRouter input and output rates
 must be lower than OpenRouter's regular rates to appear here. Savings are the
 average of the input and output rate differences, matching the public comparison page.
 
-**Last price/list change:** 2026-12-26T21:20:06Z  
+**Last price/list change:** 2026-12-27T09:20:06Z  
 Prices are checked after each CanRouter pricing sync and verified weekly.
 
 | Model | Provider | CanRouter input | OpenRouter input | CanRouter output | OpenRouter output | Average savings |
 |---|---|---:|---:|---:|---:|---:|
+| MiniMax: MiniMax M3.1 Flash | minimax | $0.0720 | $0.1500 | $0.2880 | $0.6000 | 52.0% |
 | MiniMax: MiniMax M4 | minimax | $0.3840 | $0.8000 | $1.4880 | $3.1000 | 52.0% |
 | Anthropic: Claude Fable 5 | anthropic | $6.0000 | $10.0000 | $30.0000 | $50.0000 | 40.0% |
 | Anthropic: Claude Fable 5.1 | anthropic | $6.0000 | $10.0000 | $30.0000 | $50.0000 | 40.0% |
@@ -41,7 +42,6 @@ Prices are checked after each CanRouter pricing sync and verified weekly.
 | Google: Gemini 3.1 Pro Preview | google | $1.2000 | $2.0000 | $7.2000 | $12.0000 | 40.0% |
 | Google: Gemini 3.5 Flash | google | $0.9000 | $1.5000 | $5.4000 | $9.0000 | 40.0% |
 | Google: Gemini 3.5 Flash Lite | google | $0.1800 | $0.3000 | $1.5000 | $2.5000 | 40.0% |
-| Google: Gemini 3.7 Flash | google | $0.4500 | $0.7500 | $2.2500 | $3.7500 | 40.0% |
 | Google: Gemini 3.8 Flash | google | $0.4950 | $0.8250 | $2.4750 | $4.1250 | 40.0% |
 | Google: Gemini 4 Carbon | google | $2.4000 | $4.0000 | $12.0000 | $20.0000 | 40.0% |
 | Google: Gemini 4 Hydrogen | google | $0.9000 | $1.5000 | $4.5000 | $7.5000 | 40.0% |
@@ -86,9 +86,9 @@ Prices are checked after each CanRouter pricing sync and verified weekly.
 | SpaceXSI: Grok 4.6 | x-ai | $1.2000 | $2.0000 | $3.6000 | $6.0000 | 40.0% |
 | SpaceXSI: Grok 4.7 | x-ai | $1.2000 | $2.0000 | $3.6000 | $6.0000 | 40.0% |
 | Xiaomi: MiMo-V2.6-Flash | xiaomi | $0.0840 | $0.1400 | $0.1680 | $0.2800 | 40.0% |
+| Z.ai: GLM 5.1 | z-ai | $1.1700 | $1.9500 | $3.7200 | $6.2000 | 40.0% |
 | MiniMax: MiniMax M2.5 | minimax | $0.2400 | $0.3000 | $0.9600 | $1.2000 | 20.0% |
 | MiniMax: MiniMax M3 | minimax | $0.2400 | $0.3000 | $0.9600 | $1.2000 | 20.0% |
-| MiniMax: MiniMax M3.1 Flash | minimax | $0.0720 | $0.0750 | $0.2880 | $0.3000 | 4.0% |
 
 OpenRouter prices come from CanRouter's existing pricing scraper. Availability and
 prices can change; the live comparison page is the authoritative current view.
