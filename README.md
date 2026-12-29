@@ -1,23 +1,23 @@
 # Your OpenRouter bill is too high?
 
 Keep your existing AI application. Reduce your model costs.
-Compare discounted model prices and route compatible API requests through CanRouter.
+Compare discounted model prices and route compatible API requests through CanRouter Ai.
 One endpoint. Multiple models. Transparent usage billing.
 
-CanRouter is a cheaper OpenRouter alternative for discounted AI models and affordable API calls. Save up to 52.0% on eligible models while keeping your OpenAI-compatible application.
+CanRouter Ai is a cheaper OpenRouter alternative for discounted AI models and affordable API calls. Save up to 52.0% on eligible models while keeping your OpenAI-compatible application.
 
 **[Compare model prices](https://canrouter.ai/openrouter-alternative)** · **[Calculate your savings](https://canrouter.ai/openrouter-alternative#savings-calculator)**
 
 ## AI models cheaper than OpenRouter (69)
 
-Prices are USD per **1 million tokens**. Both CanRouter input and output rates
+Prices are USD per **1 million tokens**. Both CanRouter Aiinput and output rates
 must be lower than OpenRouter's regular rates to appear here. Savings are the
 average of the input and output rate differences, matching the public comparison page.
 
 **Last price/list change:** 2026-12-28T21:20:06Z  
-Prices are checked after each CanRouter pricing sync and verified weekly.
+Prices are checked after each CanRouter Ai pricing sync and verified weekly.
 
-| Model | Provider | CanRouter input | OpenRouter input | CanRouter output | OpenRouter output | Average savings |
+| Model | Provider | CanRouter Ai input | OpenRouter input | CanRouter Ai output | OpenRouter output | Average savings |
 |---|---|---:|---:|---:|---:|---:|
 | MiniMax: MiniMax M4 | minimax | $0.3840 | $0.8000 | $1.4880 | $3.1000 | 52.0% |
 | Anthropic: Claude Fable 5 | anthropic | $6.0000 | $10.0000 | $30.0000 | $50.0000 | 40.0% |
