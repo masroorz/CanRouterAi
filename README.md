@@ -8,17 +8,18 @@ CanRouter is a cheaper OpenRouter alternative for discounted AI models and affor
 
 **[Compare model prices](https://canrouter.ai/openrouter-alternative)** · **[Calculate your savings](https://canrouter.ai/openrouter-alternative#savings-calculator)**
 
-## AI models cheaper than OpenRouter (71)
+## AI models cheaper than OpenRouter (70)
 
 Prices are USD per **1 million tokens**. Both CanRouter input and output rates
 must be lower than OpenRouter's regular rates to appear here. Savings are the
 average of the input and output rate differences, matching the public comparison page.
 
-**Last price/list change:** 2026-12-29T21:20:07Z  
+**Last price/list change:** 2026-12-30T09:20:05Z  
 Prices are checked after each CanRouter pricing sync and verified weekly.
 
 | Model | Provider | CanRouter input | OpenRouter input | CanRouter output | OpenRouter output | Average savings |
 |---|---|---:|---:|---:|---:|---:|
+| MiniMax: MiniMax M3.1 Flash | minimax | $0.0720 | $0.1500 | $0.2880 | $0.6000 | 52.0% |
 | MiniMax: MiniMax M4 | minimax | $0.3840 | $0.8000 | $1.4880 | $3.1000 | 52.0% |
 | Anthropic: Claude Fable 5 | anthropic | $6.0000 | $10.0000 | $30.0000 | $50.0000 | 40.0% |
 | Anthropic: Claude Fable 5.1 | anthropic | $6.0000 | $10.0000 | $30.0000 | $50.0000 | 40.0% |
@@ -31,7 +32,6 @@ Prices are checked after each CanRouter pricing sync and verified weekly.
 | Anthropic: Claude Opus 5 | anthropic | $3.0000 | $5.0000 | $15.0000 | $25.0000 | 40.0% |
 | Anthropic: Claude Opus 5.5 | anthropic | $2.4000 | $4.0000 | $12.0000 | $20.0000 | 40.0% |
 | Anthropic: Claude Opus 5.6 | anthropic | $2.4000 | $4.0000 | $12.0000 | $20.0000 | 40.0% |
-| Anthropic: Claude Sonnet 4.5 | anthropic | $1.8000 | $3.0000 | $9.0000 | $15.0000 | 40.0% |
 | Anthropic: Claude Sonnet 4.6 | anthropic | $1.8000 | $3.0000 | $9.0000 | $15.0000 | 40.0% |
 | Anthropic: Claude Sonnet 5 | anthropic | $1.2000 | $2.0000 | $6.0000 | $10.0000 | 40.0% |
 | Anthropic: Claude Sonnet 5.5 | anthropic | $1.2000 | $2.0000 | $6.0000 | $10.0000 | 40.0% |
@@ -61,7 +61,6 @@ Prices are checked after each CanRouter pricing sync and verified weekly.
 | OpenAI: GPT-4o-mini (2024-07-18) | openai | $0.0900 | $0.1500 | $0.3600 | $0.6000 | 40.0% |
 | OpenAI: GPT-5.1 | openai | $0.7500 | $1.2500 | $6.0000 | $10.0000 | 40.0% |
 | OpenAI: GPT-5.2 | openai | $1.0500 | $1.7500 | $8.4000 | $14.0000 | 40.0% |
-| OpenAI: GPT-5.3-Codex | openai | $1.0500 | $1.7500 | $8.4000 | $14.0000 | 40.0% |
 | OpenAI: GPT-5.4 | openai | $1.5000 | $2.5000 | $9.0000 | $15.0000 | 40.0% |
 | OpenAI: GPT-5.4 Mini | openai | $0.4500 | $0.7500 | $2.7000 | $4.5000 | 40.0% |
 | OpenAI: GPT-5.4 Pro | openai | $18.0000 | $30.0000 | $108.0000 | $180.0000 | 40.0% |
@@ -87,9 +86,9 @@ Prices are checked after each CanRouter pricing sync and verified weekly.
 | SpaceXSI: Grok 4.7 | x-ai | $1.2000 | $2.0000 | $3.6000 | $6.0000 | 40.0% |
 | Xiaomi: MiMo-V2.6-Flash | xiaomi | $0.0840 | $0.1400 | $0.1680 | $0.2800 | 40.0% |
 | Z.ai: GLM 5.1 | z-ai | $1.1700 | $1.9500 | $3.7200 | $6.2000 | 40.0% |
+| Z.ai: GLM 5.4 | z-ai | $0.8400 | $1.4000 | $2.6400 | $4.4000 | 40.0% |
 | MiniMax: MiniMax M2.5 | minimax | $0.2400 | $0.3000 | $0.9600 | $1.2000 | 20.0% |
 | MiniMax: MiniMax M3 | minimax | $0.2400 | $0.3000 | $0.9600 | $1.2000 | 20.0% |
-| MiniMax: MiniMax M3.1 Flash | minimax | $0.0720 | $0.0750 | $0.2880 | $0.3000 | 4.0% |
 
 OpenRouter prices come from CanRouter's existing pricing scraper. Availability and
 prices can change; the live comparison page is the authoritative current view.
