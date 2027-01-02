@@ -8,17 +8,18 @@ CanRouter is a cheaper OpenRouter alternative for discounted AI models and affor
 
 **[Compare model prices](https://canrouter.ai/openrouter-alternative)** · **[Calculate your savings](https://canrouter.ai/openrouter-alternative#savings-calculator)**
 
-## AI models cheaper than OpenRouter (86)
+## AI models cheaper than OpenRouter (87)
 
 Prices are USD per **1 million tokens**. Both CanRouter input and output rates
 must be lower than OpenRouter's regular rates to appear here. Savings are the
 average of the input and output rate differences, matching the public comparison page.
 
-**Last price/list change:** 2027-01-01T21:20:08Z  
+**Last price/list change:** 2027-01-02T09:20:07Z  
 Prices are checked after each CanRouter pricing sync and verified weekly.
 
 | Model | Provider | CanRouter input | OpenRouter input | CanRouter output | OpenRouter output | Average savings |
 |---|---|---:|---:|---:|---:|---:|
+| MiniMax: MiniMax M3.1 Flash | minimax | $0.0810 | $0.1500 | $0.3240 | $0.6000 | 46.0% |
 | MiniMax: MiniMax M4 | minimax | $0.4320 | $0.8000 | $1.6740 | $3.1000 | 46.0% |
 | Anthropic: Claude Fable 5 | anthropic | $8.0000 | $10.0000 | $40.0000 | $50.0000 | 20.0% |
 | Anthropic: Claude Fable 5.1 | anthropic | $8.0000 | $10.0000 | $40.0000 | $50.0000 | 20.0% |
@@ -83,6 +84,7 @@ Prices are checked after each CanRouter pricing sync and verified weekly.
 | OpenAI: GPT-6.2 Astra | openai | $6.4000 | $8.0000 | $32.0000 | $40.0000 | 20.0% |
 | OpenAI: GPT-6.2 Sol | openai | $1.6000 | $2.0000 | $8.0000 | $10.0000 | 20.0% |
 | OpenAI: GPT-6.3 Astra | openai | $6.4000 | $8.0000 | $32.0000 | $40.0000 | 20.0% |
+| Qwen: Qwen3.5 397B A17B | qwen | $0.4725 | $0.5000 | $2.8800 | $3.6000 | 20.0% |
 | Qwen: Qwen3.8 Flash | qwen | $0.1200 | $0.1500 | $0.3760 | $0.4700 | 20.0% |
 | Qwen: Qwen3.8 Max (0902) | qwen | $1.6000 | $2.0000 | $4.8000 | $6.0000 | 20.0% |
 | Qwen: Qwen3.8 Omni Flash | qwen | $0.1200 | $0.1500 | $0.3760 | $0.4700 | 20.0% |
@@ -94,16 +96,15 @@ Prices are checked after each CanRouter pricing sync and verified weekly.
 | Tencent: Hy4 | tencent | $0.3336 | $0.4170 | $1.0004 | $1.2505 | 20.0% |
 | Xiaomi: MiMo-V2.6-Flash | xiaomi | $0.1120 | $0.1400 | $0.2240 | $0.2800 | 20.0% |
 | Xiaomi: MiMo-V2.6-Pro | xiaomi | $0.3480 | $0.4350 | $0.6960 | $0.8700 | 20.0% |
-| Z.ai: GLM 5.1 | z-ai | $1.5600 | $1.9500 | $4.9600 | $6.2000 | 20.0% |
 | Z.ai: GLM 5.3 Flash | z-ai | $0.0600 | $0.0750 | $0.2000 | $0.2500 | 20.0% |
 | Z.ai: GLM 5.4 | z-ai | $1.1200 | $1.4000 | $3.5200 | $4.4000 | 20.0% |
 | Qwen: Qwen-Plus | qwen | $0.2100 | $0.2600 | $0.6300 | $0.7800 | 19.2% |
-| Qwen: Qwen3.5 397B A17B | qwen | $0.4725 | $0.5000 | $2.8800 | $3.6000 | 12.8% |
 | Z.ai: GLM 5 | z-ai | $0.5250 | $0.6000 | $1.6800 | $1.9200 | 12.5% |
-| Tencent: Hy4 flash | tencent | $0.0441 | $0.0500 | $0.1770 | $0.2000 | 11.7% |
+| Tencent: Hy4 flash | tencent | $0.0441 | $0.0500 | $0.1770 | $0.2000 | 11.5% |
 | Qwen: Qwen3.7 Max | qwen | $1.3125 | $1.4750 | $3.9375 | $4.4250 | 11.0% |
 | MiniMax: MiniMax M2.5 | minimax | $0.2700 | $0.3000 | $1.0800 | $1.2000 | 10.0% |
 | MiniMax: MiniMax M3 | minimax | $0.2700 | $0.3000 | $1.0800 | $1.2000 | 10.0% |
+| Z.ai: GLM 5.1 | z-ai | $1.1025 | $1.1900 | $3.4650 | $3.7400 | 7.4% |
 | Qwen: Qwen3.7 Plus | qwen | $0.3150 | $0.3200 | $1.2600 | $1.2800 | 1.6% |
 
 OpenRouter prices come from CanRouter's existing pricing scraper. Availability and
